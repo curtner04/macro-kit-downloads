@@ -1,8 +1,8 @@
 {
     "Schema":  1,
     "App":  "MK",
-    "Version":  "1.15.2",
-    "DownloadUrl":  "https://github.com/curtner04/macro-kit-downloads/releases/download/macro-kit-1.15.2-ca8e6dcf7f85bbdd/MK-Setup.exe",
-    "SHA256":  "ca8e6dcf7f85bbdd5cde2b63c0b08139a2526f782a419d98535bb1644da751a1",
-    "Bytes":  3738488
+    "Version":  "1.15.3",
+    "DownloadUrl":  "https://github.com/curtner04/macro-kit-downloads/releases/download/macro-kit-1.15.3-a2551d3ca6768348/MK-Setup.exe",
+    "SHA256":  "a2551d3ca6768348116b70dac8f284e40365edf73e274848ceffca19e94c755f",
+    "Bytes":  3739494
 }
